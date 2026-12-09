@@ -1,0 +1,1 @@
+ // Primenumber sol = new Primenumber();
