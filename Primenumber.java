@@ -4,7 +4,7 @@ public class Primenumber {
    public static void main(String[] args) {
        Scanner sc = new Scanner(System.in);
         System.out.println("Enter the Number/String: ");
-        // String s = sc.nextLine();
+        String s = sc.nextLine();
         Primenumber sol = new Primenumber();
        System.out.println(isPrime(1));   // Expected: false
         System.out.println(isPrime(2));   // Expected: true
